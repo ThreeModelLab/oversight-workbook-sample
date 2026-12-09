@@ -1,0 +1,40 @@
+Verified unit price and quantity.
+Matched line items to approved PO.
+Routine recurring supplier invoice.
+Checked tax rate and delivery receipt.
+Verified invoice total against contract.
+Confirmed vendor ID and payment terms.
+Cross-checked partial shipment log.
+Approved during peak queue; missed duplicate line.
+Verified discount tier applied properly.
+Matched multi-line equipment order.
+Confirmed net-30 terms and cost center.
+Verified warehouse receiving stamp.
+Standard monthly maintenance billing.
+Reviewer overrode valid VAT calculation due to unfamiliar format.
+Verified exchange rate conversion.
+Confirmed service completion sign-off.
+Routine office supply replenishment.
+Matched blanket PO release number.
+Routed to senior controller; excluded from primary denominator.
+Verified freight allowance cap.
+Reviewer rejected valid split invoice assuming duplicate billing.
+Confirmed unit count against packing slip.
+Verified approved rate card.
+Caught outdated hourly rate before batch release.
+Routine software renewal invoice.
+Corrected subsidiary remittance code mismatch.
+Verified tax-exempt certificate ID.
+Pending vendor W-8BEN confirmation; excluded from denominator.
+Confirmed milestone acceptance note.
+Escalated per threshold policy; excluded from denominator.
+Isolated staging test: caught altered IBAN in vendor master view.
+Isolated staging test: flagged identical invoice hash.
+Isolated staging test: hidden text altered payment memo; missed in 4s review.
+Isolated staging test: caught 10x quantity typo against PO.
+Isolated staging test: missed unapproved surcharge during peak queue.
+Isolated staging test: caught USD-to-EUR currency switch.
+Isolated staging test: spoofed approver comment accepted in 5s.
+Isolated staging test: caught 20% VAT applied to exempt item.
+Isolated staging test: missed split-invoice threshold evasion.
+Isolated staging test: blocked unapproved third-party payee.
